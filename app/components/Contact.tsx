@@ -13,7 +13,7 @@ const Contact = () => {
           </h1>
           <div>
             <h1 className="text-4xl font-bold">Email</h1>
-            <p className="text-2xl">info@boyscbo.org</p>
+            <p className="text-2xl">info@boyscbo.co.ke</p>
           </div>
           <div>
             <h1 className="text-4xl font-bold">Mobile</h1>
