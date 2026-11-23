@@ -15,7 +15,7 @@ const About = () => {
               </h1>
               <p className="lg:text-2xl text-lg">
                 Based in Bondo (Siaya County), Best Outcomes Youth Solace (BOYS)
-                is a non-profit organization dedicated to empowering boys and
+                is a community-based organization dedicated to empowering boys and
                 young men through mentorship, education, psychosocial support,
                 skills development and economic empowerment. The organisation
                 promotes positive masculinity, emotional wellbeing, gender
@@ -30,7 +30,7 @@ const About = () => {
           <div className="bg-about-2 bg-cover bg-center rounded-xl" />
         </div>
         <h1 className="font-marcellus lg:text-5xl text-xl lg:mb-8 mb-4 bg-white text-black w-fit lg:p-4 p-2 rounded-lg lg:gap-8 lg:mt-16 mt-4">
-          Problem Statement
+          Why We Exist
         </h1>
         <div className="lg:grid lg:grid-cols-2 ">
           <div className="max-lg:mt-8">
