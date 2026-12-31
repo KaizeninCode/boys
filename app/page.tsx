@@ -5,6 +5,7 @@ import MissionVision from "./components/MissionVision";
 import Contact from "./components/Contact";
 import Programs from "./components/Programs";
 import Testimonials from "./components/Testimonials";
+import Gallery from "./components/Gallery";
 
 const Main = () => {
   return (
@@ -13,6 +14,7 @@ const Main = () => {
       <About/>
       <MissionVision/>
       <Programs/>
+      <Gallery/>
       <Testimonials/>
       <Contact/>
     </main>

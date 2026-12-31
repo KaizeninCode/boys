@@ -19,6 +19,10 @@ export default {
         'about-2': "url('/about-2.jpg')",
         'mission-1': "url('/mission-1.jpg')",
         'mission-2': "url('/mission-2.jpg')",
+        'gallery-1': "url('/1.jpeg')",
+        'gallery-2': "url('/2.jpeg')",
+        'gallery-3': "url('/3.jpeg')",
+        'gallery-4': "url('/4.jpeg')",
       }
     },
   },
