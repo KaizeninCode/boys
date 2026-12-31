@@ -10,7 +10,7 @@ const Home = () => {
       id="home"
     >
       {/* <Navbar /> */}
-      <div className="absolute inset-0 z-0 bg-black/40 top-0 left-0" />
+      <div className="absolute inset-0 z-0 bg-black/60 top-0 left-0" />
       
       <div className="relative z-10 flex flex-col items-center justify-center h-full text-black mx-auto">
         <h1 className="text-center text-white lg:text-5xl text-xl font-marcellus font-bold md:w-3/5 lg:w-4/5 p-6 ">
