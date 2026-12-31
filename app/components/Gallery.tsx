@@ -22,7 +22,7 @@ const Testimonials = () => {
 
   return (
     <section
-      id="testimonials"
+      id="gallery"
       className="flex-1 min-h-screen opacity-70 lg:px-12 px-6 lg:py-4"
     >
       <h1 className="lg:text-5xl text-xl mx-auto my-8 font-marcellus lg:mb-8 mb-4 bg-white text-black w-fit lg:p-4 p-2 rounded-lg">

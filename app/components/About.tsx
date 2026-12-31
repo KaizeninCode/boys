@@ -27,7 +27,7 @@ const About = () => {
 
             
           </div>
-          <div className="bg-about-2 bg-cover bg-center rounded-xl" />
+          <div className="bg-gallery-5 bg-cover bg-center rounded-xl" />
         </div>
         <h1 className="font-marcellus lg:text-5xl text-xl lg:mb-8 mb-4 bg-white text-black w-fit lg:p-4 p-2 rounded-lg lg:gap-8 lg:mt-16 mt-4">
           Why We Exist

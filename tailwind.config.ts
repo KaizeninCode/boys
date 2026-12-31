@@ -23,6 +23,11 @@ export default {
         'gallery-2': "url('/2.jpeg')",
         'gallery-3': "url('/3.jpeg')",
         'gallery-4': "url('/4.jpeg')",
+        'gallery-5': "url('/5.jpeg')",
+        'gallery-6': "url('/6.jpeg')",
+        'gallery-7': "url('/7.jpeg')",
+        'gallery-8': "url('/8.jpeg')",
+        'gallery-9': "url('/9.jpeg')",
       }
     },
   },

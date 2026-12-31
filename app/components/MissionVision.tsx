@@ -80,10 +80,10 @@ const MissionVision = () => {
             the community.
           </p>
         </div>
-        <div className="bg-mission-1 bg-cover bg-center rounded-lg" />
+        <div className="bg-gallery-6 bg-cover bg-center rounded-lg" />
       </div>
       <div className="lg:grid lg:grid-cols-2 lg:gap-8 lg:mt-16">
-        <div className="bg-mission-2 bg-cover bg-center rounded-lg" />
+        <div className="bg-gallery-7 bg-cover bg-center rounded-lg" />
         <div className="lg:flex lg:flex-col lg:gap-8 space-y-4 max-lg:mt-8">
           <div>
             <h1 className="lg:text-5xl text-xl font-marcellus lg:mb-8 mb-4 bg-white text-black w-fit lg:p-4 p-2 rounded-lg">
