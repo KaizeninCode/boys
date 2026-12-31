@@ -14,8 +14,8 @@ const Main = () => {
       <About/>
       <MissionVision/>
       <Programs/>
-      <Gallery/>
       <Testimonials/>
+      <Gallery/>
       <Contact/>
     </main>
   );

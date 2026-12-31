@@ -1,6 +1,6 @@
 import React from "react";
 
-const Testimonials = () => {
+const Gallery = () => {
   const images = [
     {
       classname: "bg-gallery-1",
@@ -41,4 +41,4 @@ const Testimonials = () => {
   );
 };
 
-export default Testimonials;
+export default Gallery;
